@@ -1,0 +1,10 @@
+C:\Users\CsipaiRo\Documents\repos\Cryptographie Csipai\CaesarCodeGUI\bin\Debug\CaesarCodeGUI.exe.config
+C:\Users\CsipaiRo\Documents\repos\Cryptographie Csipai\CaesarCodeGUI\bin\Debug\CaesarCodeGUI.exe
+C:\Users\CsipaiRo\Documents\repos\Cryptographie Csipai\CaesarCodeGUI\bin\Debug\CaesarCodeGUI.pdb
+C:\Users\CsipaiRo\Documents\repos\Cryptographie Csipai\CaesarCodeGUI\obj\Debug\Cryptographie.csproj.AssemblyReference.cache
+C:\Users\CsipaiRo\Documents\repos\Cryptographie Csipai\CaesarCodeGUI\obj\Debug\CaesarCodeGUI.Form1.resources
+C:\Users\CsipaiRo\Documents\repos\Cryptographie Csipai\CaesarCodeGUI\obj\Debug\CaesarCodeGUI.Properties.Resources.resources
+C:\Users\CsipaiRo\Documents\repos\Cryptographie Csipai\CaesarCodeGUI\obj\Debug\Cryptographie.csproj.GenerateResource.cache
+C:\Users\CsipaiRo\Documents\repos\Cryptographie Csipai\CaesarCodeGUI\obj\Debug\Cryptographie.csproj.CoreCompileInputs.cache
+C:\Users\CsipaiRo\Documents\repos\Cryptographie Csipai\CaesarCodeGUI\obj\Debug\CaesarCodeGUI.exe
+C:\Users\CsipaiRo\Documents\repos\Cryptographie Csipai\CaesarCodeGUI\obj\Debug\CaesarCodeGUI.pdb

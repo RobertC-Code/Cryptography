@@ -1,0 +1,10 @@
+C:\Users\rober\Desktop\Projects\Kryptographie Csipai\CaesarCodeGUI\bin\Debug\CaesarCodeGUI.exe.config
+C:\Users\rober\Desktop\Projects\Kryptographie Csipai\CaesarCodeGUI\bin\Debug\CaesarCodeGUI.exe
+C:\Users\rober\Desktop\Projects\Kryptographie Csipai\CaesarCodeGUI\bin\Debug\CaesarCodeGUI.pdb
+C:\Users\rober\Desktop\Projects\Kryptographie Csipai\CaesarCodeGUI\obj\Debug\Kryptographie.csproj.AssemblyReference.cache
+C:\Users\rober\Desktop\Projects\Kryptographie Csipai\CaesarCodeGUI\obj\Debug\CaesarCodeGUI.Form1.resources
+C:\Users\rober\Desktop\Projects\Kryptographie Csipai\CaesarCodeGUI\obj\Debug\CaesarCodeGUI.Properties.Resources.resources
+C:\Users\rober\Desktop\Projects\Kryptographie Csipai\CaesarCodeGUI\obj\Debug\Kryptographie.csproj.GenerateResource.cache
+C:\Users\rober\Desktop\Projects\Kryptographie Csipai\CaesarCodeGUI\obj\Debug\Kryptographie.csproj.CoreCompileInputs.cache
+C:\Users\rober\Desktop\Projects\Kryptographie Csipai\CaesarCodeGUI\obj\Debug\CaesarCodeGUI.exe
+C:\Users\rober\Desktop\Projects\Kryptographie Csipai\CaesarCodeGUI\obj\Debug\CaesarCodeGUI.pdb
